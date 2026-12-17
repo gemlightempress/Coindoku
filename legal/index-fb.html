@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Coindoku — Legal &amp; Support</title>
+<meta name="description" content="Coindoku, a coin Sudoku puzzle by Gemlight Empress.">
+<link rel="icon" href="app-icon.png">
+<link rel="stylesheet" href="style-fb.css">
+<script>
+  /* Inside the game's page viewer only (?inapp=1): hide the site header and add the game's Home button.
+     Opened on its own (website / Facebook's privacy link), the page shows the app icon header and no Home button. */
+  if (/[?&]inapp=1(&|$)/.test(location.search)) {
+    document.documentElement.classList.add('embedded');
+    document.addEventListener('DOMContentLoaded', function () {
+      var b = document.createElement('button');
+      b.className = 'home-fab'; b.id = 'home-fab'; b.type = 'button'; b.setAttribute('aria-label', 'Home');
+      document.body.insertBefore(b, document.body.firstChild);
+    });
+  }
+</script>
+</head>
+<body>
+
+
+<div class="top">
+  <div class="wrap">
+    <header class="site">
+      <a href="index-fb.html" class="brand">
+        <img class="brand-mark" src="app-icon.png" alt="Coindoku icon">
+        <span class="brand-name">Coindoku</span>
+      </a>
+      <nav class="site" aria-label="Legal pages">
+      <a href="about-fb.html">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="tile"></span> Coindoku</div>
+      <h1>Coindoku</h1>
+      <p class="lede">Legal information and help for Coindoku on Facebook Instant Games, by Gemlight Empress.</p>
+      <p class="meta">Last updated: December 2026</p>
+    </section>
+  </div>
+</div>
+
+<main class="content">
+  <div class="wrap">
+
+    <div class="hub-icon"><img src="app-icon.png" alt="Coindoku app icon"></div>
+
+    <h2>Pages</h2>
+    <ul class="hub-list">
+      <li><a href="about-fb.html"><strong>About</strong> &mdash; the game and the studio</a></li>
+      <li><a href="privacy-fb.html"><strong>Privacy Policy</strong> &mdash; what the game collects and your choices</a></li>
+      <li><a href="terms-fb.html"><strong>Terms of Service</strong> &mdash; the terms for playing Coindoku</a></li>
+      <li><a href="support-fb.html"><strong>Help &amp; Support</strong> &mdash; common questions and how to reach us</a></li>
+    </ul>
+
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <div class="tile-row"><span style="background:var(--coral)"></span><span style="background:var(--gold)"></span><span style="background:var(--mint)"></span></div>
+      <div>
+        <p>Support: <strong class="plain-link">support@gemlightempress.com</strong></p>
+        <p>Website: <strong class="plain-link">https://gemlightempress.com/</strong></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <div class="foot-brand"><img src="app-icon.png" alt=""><span>&copy; 2026 Gemlight Empress. All rights reserved.</span></div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="about-fb.html">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

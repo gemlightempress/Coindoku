@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>About — Coindoku</title>
+<meta name="description" content="Coindoku, a coin Sudoku puzzle by Gemlight Empress.">
+<link rel="icon" href="app-icon.png">
+<link rel="stylesheet" href="style-fb.css">
+<script>
+  /* Inside the game's page viewer only (?inapp=1): hide the site header and add the game's Home button.
+     Opened on its own (website / Facebook's privacy link), the page shows the app icon header and no Home button. */
+  if (/[?&]inapp=1(&|$)/.test(location.search)) {
+    document.documentElement.classList.add('embedded');
+    document.addEventListener('DOMContentLoaded', function () {
+      var b = document.createElement('button');
+      b.className = 'home-fab'; b.id = 'home-fab'; b.type = 'button'; b.setAttribute('aria-label', 'Home');
+      document.body.insertBefore(b, document.body.firstChild);
+    });
+  }
+</script>
+</head>
+<body>
+
+
+<div class="top">
+  <div class="wrap">
+    <header class="site">
+      <a href="index-fb.html" class="brand">
+        <img class="brand-mark" src="app-icon.png" alt="Coindoku icon">
+        <span class="brand-name">Coindoku</span>
+      </a>
+      <nav class="site" aria-label="Legal pages">
+      <a href="about-fb.html" class="current" aria-current="page">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="tile"></span> About</div>
+      <h1>Coindoku</h1>
+      <p class="lede">Fill the grid with coins and solve Sudoku puzzles across four modes.</p>
+      <p class="meta">Last updated: December 2026</p>
+    </section>
+  </div>
+</div>
+
+<main class="content">
+  <div class="wrap">
+
+    <h2>About the Game</h2>
+    <p>Welcome to Coindoku, a coin Sudoku puzzle: fill the grid with coins so that every row, every column and every box holds each coin exactly once. Choose a quick 6×6 or a classic 9×9 board, and play four modes — Golden Classic, Daily Crown, Prime Rush and Coin Master.</p>
+
+    <div class="section-divider"><span></span><span></span><span></span></div>
+
+    <h2>Studio</h2>
+    <p>Gemlight Empress is built on the belief that games are more than entertainment — they are worlds waiting to be discovered. We create original experiences with artistic vision, technical excellence, and a commitment to quality in every detail.</p>
+
+
+    <h2>What's Inside</h2>
+    <ul>
+      <li><strong>Six boosters</strong> &mdash; Magical Hint reveals a coin, Golden Row, Golden Column and Box Reveal fill a whole row, column or box, Clock Freeze stops the timer, Lucky Shield blocks a wrong coin.</li>
+      <li><strong>Panda Coins</strong> &mdash; earned by playing, spent on boosters and coin themes.</li>
+      <li><strong>Daily Rewards and a Lucky Flip</strong> &mdash; something free every day you play.</li>
+      <li><strong>Achievements</strong> across every mode and play style.</li>
+      <li><strong>Saved to your Facebook account</strong>, so your progress follows you to every device.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <div class="tile-row"><span style="background:var(--coral)"></span><span style="background:var(--gold)"></span><span style="background:var(--mint)"></span></div>
+      <div>
+        <p>Support: <strong class="plain-link">support@gemlightempress.com</strong></p>
+        <p>Website: <strong class="plain-link">https://gemlightempress.com/</strong></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <div class="foot-brand"><img src="app-icon.png" alt=""><span>&copy; 2026 Gemlight Empress. All rights reserved.</span></div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="about-fb.html">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
